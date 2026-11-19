@@ -1,5 +1,12 @@
 # Changelog
 
+1.4.4
+- Improved the contrast of the GitHub and Patreon icons in Settings.
+
+1.4.3
+- Updated the Pointauc launcher, wheel, JSON download, and CSV copy icons.
+- Refreshed the GitHub and Patreon icons in Settings.
+
 1.4.2
 - Updated the Telegram contact and added a 128 px icon for Firefox Add-ons Manager.
 

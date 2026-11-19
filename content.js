@@ -54,7 +54,7 @@
         // SVG Icon
         const jsonIcon = document.createElementNS("http://www.w3.org/2000/svg", "svg");
         jsonIcon.setAttribute("viewBox", "0 0 24 24");
-        jsonIcon.innerHTML = '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line>';
+        jsonIcon.innerHTML = "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2M7 11l5 5l5-5m-5-7v12\"/>";
         
         const jsonText = document.createElement('span');
         jsonText.textContent = chrome.i18n.getMessage('btnJson');
@@ -70,7 +70,7 @@
 
         const copyIcon = document.createElementNS("http://www.w3.org/2000/svg", "svg");
         copyIcon.setAttribute("viewBox", "0 0 24 24");
-        copyIcon.innerHTML = '<rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>';
+        copyIcon.innerHTML = "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M7 9.667A2.667 2.667 0 0 1 9.667 7h8.666A2.667 2.667 0 0 1 21 9.667v8.666A2.667 2.667 0 0 1 18.333 21H9.667A2.667 2.667 0 0 1 7 18.333z\"/><path d=\"M4.012 16.737A2 2 0 0 1 3 15V5c0-1.1.9-2 2-2h10c.75 0 1.158.385 1.5 1\"/></g>";
         
         const copyText = document.createElement('span');
         copyText.textContent = chrome.i18n.getMessage('btnCsv');
