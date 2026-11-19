@@ -1,4 +1,5 @@
 {
+    "iconPickerLicenses": {"message":"图标许可证"},
   "extDescription": {
     "message": "将动漫列表导出为 Pointauc JSON/CSV"
   },

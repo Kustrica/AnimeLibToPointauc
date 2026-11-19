@@ -1,4 +1,5 @@
 {
+    "iconPickerLicenses": {"message":"Ліцензії значків"},
   "extDescription": {
     "message": "Експорт списку аніме в Pointauc JSON/CSV"
   },

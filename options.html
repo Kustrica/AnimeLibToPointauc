@@ -48,7 +48,33 @@
         img[src$="/github-64.png"], img[src$="/patreon-128-140.png"] {
             filter: brightness(0) invert(1);
         }
-</style>
+        .icon-license-footer {
+            border-top: 1px solid #444;
+            margin-top: 16px;
+            padding: 12px 0;
+            color: #b8b6c3;
+            font-size: 13px;
+        }
+        .icon-license-footer summary {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            cursor: pointer;
+            font-weight: 500;
+        }
+        .icon-license-footer summary::-webkit-details-marker { display: none; }
+        .license-chevron {
+            width: 7px;
+            height: 7px;
+            border: solid currentColor;
+            border-width: 0 2px 2px 0;
+            transform: rotate(45deg);
+            margin-inline-end: 4px;
+        }
+        .icon-license-footer details[open] .license-chevron { transform: rotate(225deg); }
+        .icon-license-footer li { margin-block: 4px; }
+        .icon-license-footer a { color: inherit; text-underline-offset: 3px; }
+    </style>
 </head>
 <body>
     <div class="container">
@@ -71,5 +97,15 @@
         </div>
     </div>
     <script src="options.js"></script>
+    <footer class="icon-license-footer">
+        <details>
+            <summary><span data-i18n="iconPickerLicenses">Icon licenses</span><span class="license-chevron" aria-hidden="true"></span></summary>
+            <ul>
+                <li>Tabler · <a href="LICENSE-TABLER.txt">MIT</a></li>
+                <li>Simple Icons · <a href="LICENSE-SIMPLE-ICONS.txt">CC0</a></li>
+            </ul>
+            <a href="ICON-LICENSES.txt" data-i18n="iconPickerLicenses">Icon licenses</a>
+        </details>
+    </footer>
 </body>
 </html>

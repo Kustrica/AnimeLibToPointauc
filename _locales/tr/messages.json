@@ -1,4 +1,5 @@
 {
+    "iconPickerLicenses": {"message":"Simge lisansları"},
   "extDescription": {
     "message": "Anime listesini Pointauc JSON/CSV olarak dışa aktar"
   },

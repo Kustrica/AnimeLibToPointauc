@@ -1,5 +1,8 @@
 # Changelog
 
+1.4.5
+- Added a localized icon licenses footer in Settings.
+
 1.4.4
 - Improved the contrast of the GitHub and Patreon icons in Settings.
 

@@ -1,4 +1,5 @@
 {
+    "iconPickerLicenses": {"message":"Giấy phép biểu tượng"},
   "extDescription": {
     "message": "Xuất danh sách anime sang Pointauc JSON/CSV"
   },

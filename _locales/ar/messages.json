@@ -1,4 +1,5 @@
 {
+    "iconPickerLicenses": {"message":"تراخيص الأيقونات"},
   "extDescription": {
     "message": "تصدير قائمة الأنمي إلى Pointauc JSON/CSV"
   },

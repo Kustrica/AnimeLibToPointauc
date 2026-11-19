@@ -1,4 +1,5 @@
 {
+    "iconPickerLicenses": {"message":"アイコンのライセンス"},
   "extDescription": {
     "message": "アニメリストを Pointauc JSON/CSV にエクスポート"
   },

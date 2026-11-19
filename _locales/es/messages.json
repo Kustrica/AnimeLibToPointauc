@@ -1,4 +1,5 @@
 {
+    "iconPickerLicenses": {"message":"Licencias de iconos"},
   "extDescription": {
     "message": "Exportar lista de anime a Pointauc JSON/CSV"
   },
