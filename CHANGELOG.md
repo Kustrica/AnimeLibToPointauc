@@ -1,5 +1,8 @@
 # Changelog
 
+1.4.1
+- Updated the extension icon.
+
 1.4
 - The Pointauc button now opens https://pointauc.com/ instead of the test site test.pointauc.com.
 
