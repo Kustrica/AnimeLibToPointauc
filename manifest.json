@@ -1,17 +1,18 @@
 {
   "manifest_version": 3,
   "name": "__MSG_extensionName__",
-  "version": "1.4.1",
-  "author": "Kustrica (Telegram: @kustric)",
+  "version": "1.4.2",
+  "author": "Kustrica (Telegram: @kustricadev)",
   "description": "__MSG_extensionDescription__",
   "default_locale": "ru",
   "permissions": ["clipboardWrite"],
-  "homepage_url": "https://t.me/kustric",
+  "homepage_url": "https://t.me/kustricadev",
   "action": {
     "default_title": "AnimeLib to Pointauc",
     "default_icon": "icon/icon-96.png"
   },
   "icons": {
+    "128": "icon/addon-128.png",
     "64": "icon/main-64.png"
   },
   "options_ui": {
