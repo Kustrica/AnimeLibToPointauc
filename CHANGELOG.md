@@ -1,6 +1,6 @@
 # Changelog
 
-1.4.6
+1.4.7
 - Added a localized Firefox Add-ons review banner in Settings.
 
 1.4.5
