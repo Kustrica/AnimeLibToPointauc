@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"Лицензии значков"},
+  "iconPickerLicenses": {
+    "message": "Лицензии значков"
+  },
   "extDescription": {
     "message": "Экспорт списка аниме в Pointauc JSON/CSV"
   },
@@ -32,5 +34,14 @@
   },
   "settingsTitle": {
     "message": "Настройки"
+  },
+  "reviewBannerTitle": {
+    "message": "Нравится AnimeLib to Pointauc?"
+  },
+  "reviewBannerDesc": {
+    "message": "Пожалуйста, оставьте отзыв на Firefox Add-ons. Это очень помогает развитию расширения."
+  },
+  "reviewBannerButton": {
+    "message": "Оставить отзыв"
   }
 }

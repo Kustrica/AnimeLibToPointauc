@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"아이콘 라이선스"},
+  "iconPickerLicenses": {
+    "message": "아이콘 라이선스"
+  },
   "extDescription": {
     "message": "애니메이션 목록을 Pointauc JSON/CSV로 내보내기"
   },
@@ -32,5 +34,14 @@
   },
   "settingsTitle": {
     "message": "설정"
+  },
+  "reviewBannerTitle": {
+    "message": "AnimeLib to Pointauc이(가) 마음에 드시나요?"
+  },
+  "reviewBannerDesc": {
+    "message": "Firefox Add-ons에 리뷰를 남겨 주세요. 확장 프로그램 성장에 큰 도움이 됩니다."
+  },
+  "reviewBannerButton": {
+    "message": "리뷰 작성"
   }
 }

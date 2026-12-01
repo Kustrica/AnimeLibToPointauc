@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"Giấy phép biểu tượng"},
+  "iconPickerLicenses": {
+    "message": "Giấy phép biểu tượng"
+  },
   "extDescription": {
     "message": "Xuất danh sách anime sang Pointauc JSON/CSV"
   },
@@ -32,5 +34,14 @@
   },
   "settingsTitle": {
     "message": "Cài đặt"
+  },
+  "reviewBannerTitle": {
+    "message": "Bạn thích AnimeLib to Pointauc?"
+  },
+  "reviewBannerDesc": {
+    "message": "Hãy để lại đánh giá trên Firefox Add-ons. Điều đó giúp tiện ích phát triển rất nhiều."
+  },
+  "reviewBannerButton": {
+    "message": "Viết đánh giá"
   }
 }

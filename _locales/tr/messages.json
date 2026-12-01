@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"Simge lisansları"},
+  "iconPickerLicenses": {
+    "message": "Simge lisansları"
+  },
   "extDescription": {
     "message": "Anime listesini Pointauc JSON/CSV olarak dışa aktar"
   },
@@ -32,5 +34,14 @@
   },
   "settingsTitle": {
     "message": "Ayarlar"
+  },
+  "reviewBannerTitle": {
+    "message": "AnimeLib to Pointauc hoşunuza gitti mi?"
+  },
+  "reviewBannerDesc": {
+    "message": "Lütfen Firefox Add-ons üzerinde bir yorum bırakın. Bu, eklentinin gelişmesine çok yardımcı olur."
+  },
+  "reviewBannerButton": {
+    "message": "Yorum yaz"
   }
 }

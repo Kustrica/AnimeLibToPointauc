@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"Ліцэнзіі значкоў"},
+  "iconPickerLicenses": {
+    "message": "Ліцэнзіі значкоў"
+  },
   "extensionName": {
     "message": "AnimeLib to Pointauc"
   },
@@ -32,5 +34,14 @@
   },
   "settingsTitle": {
     "message": "Налады"
+  },
+  "reviewBannerTitle": {
+    "message": "Падабаецца AnimeLib to Pointauc?"
+  },
+  "reviewBannerDesc": {
+    "message": "Калі ласка, пакіньце водгук на Firefox Add-ons. Гэта вельмі дапамагае развіццю пашырэння."
+  },
+  "reviewBannerButton": {
+    "message": "Пакінуць водгук"
   }
 }

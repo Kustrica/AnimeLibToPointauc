@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"アイコンのライセンス"},
+  "iconPickerLicenses": {
+    "message": "アイコンのライセンス"
+  },
   "extDescription": {
     "message": "アニメリストを Pointauc JSON/CSV にエクスポート"
   },
@@ -32,5 +34,14 @@
   },
   "settingsTitle": {
     "message": "設定"
+  },
+  "reviewBannerTitle": {
+    "message": "AnimeLib to Pointauc を気に入りましたか？"
+  },
+  "reviewBannerDesc": {
+    "message": "Firefox Add-ons でレビューを書いていただけると、拡張機能の開発の大きな励みになります。"
+  },
+  "reviewBannerButton": {
+    "message": "レビューを書く"
   }
 }

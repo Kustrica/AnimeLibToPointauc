@@ -1,5 +1,8 @@
 # Changelog
 
+1.4.6
+- Added a localized Firefox Add-ons review banner in Settings.
+
 1.4.5
 - Added a localized icon licenses footer in Settings.
 

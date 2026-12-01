@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"圖示授權"},
+  "iconPickerLicenses": {
+    "message": "圖示授權"
+  },
   "extDescription": {
     "message": "將動漫列表導出為 Pointauc JSON/CSV"
   },
@@ -32,5 +34,14 @@
   },
   "settingsTitle": {
     "message": "設定"
+  },
+  "reviewBannerTitle": {
+    "message": "喜歡 AnimeLib to Pointauc 嗎？"
+  },
+  "reviewBannerDesc": {
+    "message": "歡迎在 Firefox Add-ons 上留下評價，這能大幅幫助擴充功能持續改進。"
+  },
+  "reviewBannerButton": {
+    "message": "撰寫評價"
   }
 }

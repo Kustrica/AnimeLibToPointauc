@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"Lisensi ikon"},
+  "iconPickerLicenses": {
+    "message": "Lisensi ikon"
+  },
   "extDescription": {
     "message": "Ekspor daftar anime ke Pointauc JSON/CSV"
   },
@@ -32,5 +34,14 @@
   },
   "settingsTitle": {
     "message": "Pengaturan"
+  },
+  "reviewBannerTitle": {
+    "message": "Suka dengan AnimeLib to Pointauc?"
+  },
+  "reviewBannerDesc": {
+    "message": "Silakan tulis ulasan di Firefox Add-ons. Ini sangat membantu pengembangan ekstensi."
+  },
+  "reviewBannerButton": {
+    "message": "Tulis ulasan"
   }
 }

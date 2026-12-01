@@ -9,19 +9,65 @@
             color: #fbfbfe;
             font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
             display: flex;
+            flex-direction: column;
             justify-content: center;
             align-items: center;
-            height: 100vh;
+            min-height: 100vh;
+            padding: 24px;
+            box-sizing: border-box;
             margin: 0;
         }
         .container {
             background: #2b2a33;
             border-radius: 16px;
-            padding: 30px;
+            padding: 26px 28px;
             box-shadow: 0 4px 20px rgba(0,0,0,0.4);
             text-align: center;
-            min-width: 300px;
+            width: 100%;
+            max-width: 440px;
+            box-sizing: border-box;
         }
+        .review-banner {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+            background: linear-gradient(135deg, rgba(255, 148, 0, 0.13) 0%, rgba(255, 148, 0, 0.04) 100%);
+            border: 1px solid rgba(255, 148, 0, 0.38);
+            border-radius: 10px;
+            padding: 16px 18px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .review-title {
+            font-size: 15px;
+            font-weight: 600;
+            color: #fbfbfe;
+            margin: 0 0 4px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .review-stars { color: #ff9400; letter-spacing: 1px; font-size: 13px; }
+        .review-desc { font-size: 13px; color: #c8c7d2; margin: 0; line-height: 1.45; }
+        .review-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: #ff9400;
+            color: #1c1b22;
+            text-decoration: none;
+            font-size: 13.5px;
+            font-weight: 600;
+            padding: 9px 16px;
+            border-radius: 6px;
+            white-space: nowrap;
+            box-shadow: 0 2px 6px rgba(255, 148, 0, 0.25);
+            transition: background 0.15s, transform 0.15s;
+        }
+        .review-cta:hover { background: #ffb347; transform: translateY(-1px); }
         .social-links {
             display: flex;
             justify-content: center;
@@ -78,6 +124,21 @@
 </head>
 <body>
     <div class="container">
+        <div class="review-banner">
+            <div>
+                <p class="review-title">
+                    <span data-i18n="reviewBannerTitle">Enjoying AnimeLib to Pointauc?</span>
+                    <span class="review-stars" aria-hidden="true">★★★★★</span>
+                </p>
+                <p class="review-desc" data-i18n="reviewBannerDesc">Please leave a review on Firefox Add-ons. It really helps the extension grow.</p>
+            </div>
+            <a class="review-cta" href="https://addons.mozilla.org/firefox/addon/animelib-to-pointauc/" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="reviewBannerButton">Leave a review</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17L17 7"/><path d="M7 7h10v10"/>
+                </svg>
+            </a>
+        </div>
         <div class="social-links">
              <a href="https://github.com/Kustrica/AnimeLibToPointauc" target="_blank" title="GitHub">
                 <img src="icon/github-64.png">
